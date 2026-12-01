@@ -1,5 +1,6 @@
 plugins {
     alias(libs.plugins.android.application)
+    id("com.google.gms.google-services")
 }
 
 android {
@@ -41,4 +42,8 @@ dependencies {
     androidTestImplementation(libs.espresso.core)
     androidTestImplementation(libs.ext.junit)
     implementation("com.android.volley:volley:1.2.1")
+    // Importa el BoM para controlar las versiones
+    implementation(platform("com.google.firebase:firebase-bom:35.2.0"))
+    // Agrega la dependencia de Firebase Authentication
+    implementation("com.google.firebase:firebase-auth")
 }

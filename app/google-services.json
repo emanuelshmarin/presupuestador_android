@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "758666316503",
+    "project_id": "presupuestador-e6b63",
+    "storage_bucket": "presupuestador-e6b63.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:758666316503:android:4715cd8baa2488c7b47e92",
+        "android_client_info": {
+          "package_name": "com.example.presupuestador"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCNhA0q81yQDlhSa6bYHKSaQjPqaR64wfg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

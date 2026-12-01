@@ -9,7 +9,7 @@ import java.net.CookiePolicy;
 
 public class ApiClient {
 
-    public static final String BASE_URL = "http://192.168.56.1/presupuestador/api/";
+    public static final String BASE_URL = "https://presupuestadorweb-production.up.railway.app/api/";
 
     private static ApiClient instancia;
     private RequestQueue cola;
