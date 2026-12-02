@@ -256,7 +256,7 @@ public class RegistroActivity extends AppCompatActivity {
 
                         Toast.makeText(
                                 this,
-                                "Error al guardar los datos: " + cuerpo,
+                                "Error HTTP: " + codigo + "\nRespuesta: " + cuerpo,
                                 Toast.LENGTH_LONG
                         ).show();
                     }
